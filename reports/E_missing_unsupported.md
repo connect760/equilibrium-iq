@@ -1,6 +1,6 @@
 # E. Missing and unsupported indicators
 
-Assessment date 2026-11-16. No WACC, cost of equity, sector threshold or scoring scale is assumed, so no CELI indicator is scored yet.
+Assessment date 2026-11-23. No WACC, cost of equity, sector threshold or scoring scale is assumed, so no CELI indicator is scored yet.
 
 
 ## MICROSOFT CORP (MSFT) · corporate model
