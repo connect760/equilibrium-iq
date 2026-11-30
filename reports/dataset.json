@@ -1,13 +1,13 @@
 {
  "peers": {
-  "file": "data/peers/peer_inputs_2026-11-23.json",
+  "file": "data/peers/peer_inputs_2026-11-30.json",
   "count": 398,
   "list_source": "config/peers_sp500.csv",
   "min_peers": 10,
-  "built_at": "2026-11-23T18:09:01Z"
+  "built_at": "2026-11-30T19:14:18Z"
  },
- "generated_at": "2026-11-23T18:09:06Z",
- "asof": "2026-11-23",
+ "generated_at": "2026-11-30T19:14:23Z",
+ "asof": "2026-11-30",
  "methodology": "CELI-100 v3.0",
  "source": "SEC EDGAR (data.sec.gov companyfacts + submissions)",
  "companies": [
@@ -33,21 +33,21 @@
     "model_detected": "corporate",
     "model_conflict": false
    },
-   "assessment_id": "0000789019-2026-11-23-a769b390bd0b",
-   "input_hash": "a769b390bd0b11ef565b18d91259016ccf5fbce7faa60e34330a2967d122728f",
+   "assessment_id": "0000789019-2026-11-30-bf2466f0f596",
+   "input_hash": "bf2466f0f5966c5513310e93bad026636891706e6364bb5bd585eefc7eedeb50",
    "code_fingerprint": "bc7cf0f65c8cd9417b96033d21d5e477090c5c05dd8ed2bb31bf83f9e09c4f9b",
    "sources": {
     "companyfacts": {
      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json",
      "sha256": "8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea",
-     "fetched_at": "2026-11-23T18:04:59Z",
+     "fetched_at": "2026-11-30T19:09:10Z",
      "bytes": 4938072
     },
     "submissions": {
      "url": "https://data.sec.gov/submissions/CIK0000789019.json",
-     "sha256": "0c7415804bdda6f5daea74122223596eecc02ee5fe23de8e83cf4e2630ff03e0",
-     "fetched_at": "2026-11-23T18:04:58Z",
-     "bytes": 186831
+     "sha256": "562abb0a5e834bd4c5510e4cc2e130c5d9cf8b1c076328804f7588c6a03f2963",
+     "fetched_at": "2026-11-30T19:09:09Z",
+     "bytes": 185316
     }
    },
    "counts": {
@@ -6796,7 +6796,7 @@
         "value": 0.01968126629869435,
         "peers": 71,
         "percentile": 71.83,
-        "peer_median": 0.034720648878592525
+        "peer_median": 0.03540983353503218
        }
       ],
       "group": "Information Technology",
@@ -6843,7 +6843,7 @@
         "value": 50.880694854146185,
         "peers": 57,
         "percentile": 12.28,
-        "peer_median": 12.7999714306121
+        "peer_median": 12.802721788898328
        }
       ],
       "group": "Information Technology",
@@ -6986,29 +6986,29 @@
     "former_names": [
      {
       "name": "NVIDIA CORP/CA",
-      "from": "1998-05-07T00:00:00.000Z",
-      "to": "2002-06-04T00:00:00.000Z"
+      "from": "1998-05-07T04:00:00.000Z",
+      "to": "2002-06-04T04:00:00.000Z"
      }
     ],
     "model_declared": "corporate",
     "model_detected": "corporate",
     "model_conflict": false
    },
-   "assessment_id": "0001045810-2026-11-23-b41026fb8244",
-   "input_hash": "b41026fb82449af7e7f044ea5faea7d30f7b994fc182bb011a6d18e9c3e383ce",
+   "assessment_id": "0001045810-2026-11-30-a57c3fa5eba6",
+   "input_hash": "a57c3fa5eba68ac81752456eb55cc85a0fd45004ced10cb7bb8efd06653054d9",
    "code_fingerprint": "bc7cf0f65c8cd9417b96033d21d5e477090c5c05dd8ed2bb31bf83f9e09c4f9b",
    "sources": {
     "companyfacts": {
      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json",
      "sha256": "19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff",
-     "fetched_at": "2026-11-23T18:04:59Z",
+     "fetched_at": "2026-11-30T19:09:12Z",
      "bytes": 4092966
     },
     "submissions": {
      "url": "https://data.sec.gov/submissions/CIK0001045810.json",
-     "sha256": "9df2c689497def8563b4e1efc4b58336a308beb626908b12a4d4be8df638de4e",
-     "fetched_at": "2026-11-23T18:04:59Z",
-     "bytes": 160424
+     "sha256": "7c07b0a81346ce337884f26d353cd752ad7db6b380e980f73f7c60297a51ad63",
+     "fetched_at": "2026-11-30T19:09:11Z",
+     "bytes": 160578
     }
    },
    "counts": {
@@ -14184,7 +14184,7 @@
         "value": 0.17540964234502707,
         "peers": 71,
         "percentile": 5.63,
-        "peer_median": 0.03410356709715942
+        "peer_median": 0.034720648878592525
        }
       ],
       "group": "Information Technology",
@@ -14230,7 +14230,7 @@
         "value": 503.42471042471044,
         "peers": 57,
         "percentile": 1.75,
-        "peer_median": 12.7999714306121
+        "peer_median": 12.802721788898328
        }
       ],
       "group": "Information Technology",
@@ -14547,7 +14547,7 @@
      {
       "name": "JPMORGAN CHASE & CO",
       "from": "2009-02-02T00:00:00.000Z",
-      "to": "2026-11-23T00:00:00.000Z"
+      "to": "2026-11-30T00:00:00.000Z"
      },
      {
       "name": "J P MORGAN CHASE & CO",
@@ -14569,26 +14569,26 @@
     "model_detected": "bank",
     "model_conflict": false
    },
-   "assessment_id": "0000019617-2026-11-23-6318b115974a",
-   "input_hash": "6318b115974abb7e369e85781d9c2f78bb2291a79c4708dbe3af6352745ccf43",
+   "assessment_id": "0000019617-2026-11-30-80ad07842d18",
+   "input_hash": "80ad07842d18835b9d3eb2a0e48ebc36a1451a60ffa3c056c2f13df626d86c62",
    "code_fingerprint": "bc7cf0f65c8cd9417b96033d21d5e477090c5c05dd8ed2bb31bf83f9e09c4f9b",
    "sources": {
     "companyfacts": {
      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json",
-     "sha256": "3e0b811866fbd03593491d35f0ac32627f0269f35e9a0e8943a4f06c55b84c30",
-     "fetched_at": "2026-11-23T18:05:14Z",
-     "bytes": 8154377
+     "sha256": "b67ba068adae1b339e69246b5ea4de44cee7cf3fc5b1aed337be3f792c8452ec",
+     "fetched_at": "2026-11-30T19:09:54Z",
+     "bytes": 8168472
     },
     "submissions": {
      "url": "https://data.sec.gov/submissions/CIK0000019617.json",
-     "sha256": "20f34042f15c2070a573341c6da499d0ef40a42a50d335b72c7f38b5cdca7cb1",
-     "fetched_at": "2026-11-23T18:04:59Z",
-     "bytes": 4648393
+     "sha256": "c3d4044862b6cecabc68ed916ae5024ab60ac07fbd50f9e8facb3fa655764b66",
+     "fetched_at": "2026-11-30T19:09:13Z",
+     "bytes": 4672818
     }
    },
    "counts": {
-    "facts": 55335,
-    "facts_new_in_db": 88,
+    "facts": 55452,
+    "facts_new_in_db": 117,
     "filings_registered": 485,
     "ten_k": 12,
     "ten_q": 37,
@@ -19483,39 +19483,39 @@
     "former_names": [
      {
       "name": "APPLE INC",
-      "from": "2007-01-10T05:00:00.000Z",
-      "to": "2019-08-05T04:00:00.000Z"
+      "from": "2007-01-10T00:00:00.000Z",
+      "to": "2019-08-05T00:00:00.000Z"
      },
      {
       "name": "APPLE COMPUTER INC",
-      "from": "1994-01-26T05:00:00.000Z",
-      "to": "2007-01-04T05:00:00.000Z"
+      "from": "1994-01-26T00:00:00.000Z",
+      "to": "2007-01-04T00:00:00.000Z"
      },
      {
       "name": "APPLE COMPUTER INC/ FA",
-      "from": "1997-07-28T04:00:00.000Z",
-      "to": "1997-07-28T04:00:00.000Z"
+      "from": "1997-07-28T00:00:00.000Z",
+      "to": "1997-07-28T00:00:00.000Z"
      }
     ],
     "model_declared": "corporate",
     "model_detected": "corporate",
     "model_conflict": false
    },
-   "assessment_id": "0000320193-2026-11-23-dd418d11aa7e",
-   "input_hash": "dd418d11aa7ebf33003cfa26e4dc900c02eeb251e554b0ffe47310567d7aba1f",
+   "assessment_id": "0000320193-2026-11-30-e6621aada940",
+   "input_hash": "e6621aada940ef349a75e2a23551a887b9039c8b8ed056ad04b4800c8644506e",
    "code_fingerprint": "bc7cf0f65c8cd9417b96033d21d5e477090c5c05dd8ed2bb31bf83f9e09c4f9b",
    "sources": {
     "companyfacts": {
      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json",
      "sha256": "f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad",
-     "fetched_at": "2026-11-23T18:05:15Z",
+     "fetched_at": "2026-11-30T19:09:55Z",
      "bytes": 3859564
     },
     "submissions": {
      "url": "https://data.sec.gov/submissions/CIK0000320193.json",
-     "sha256": "f001022596bb110c821112a8b12f794e0d5c545475b7d5f0ccfb42d9b431e57b",
-     "fetched_at": "2026-11-23T18:05:14Z",
-     "bytes": 164356
+     "sha256": "11b7ed95c9b13eb0900649dc5ca9ff0a2736dd7bce7111761dcacae758ff45ad",
+     "fetched_at": "2026-11-30T19:09:55Z",
+     "bytes": 164799
     }
    },
    "counts": {
@@ -26739,7 +26739,7 @@
         "value": 0.011510868895735583,
         "peers": 71,
         "percentile": 85.92,
-        "peer_median": 0.034720648878592525
+        "peer_median": 0.03540983353503218
        }
       ],
       "group": "Information Technology",
@@ -26972,30 +26972,30 @@
     "model_detected": "corporate",
     "model_conflict": false
    },
-   "assessment_id": "0001018724-2026-11-23-6c1b6a5eb612",
-   "input_hash": "6c1b6a5eb6123e53b82be2f387e8cd6cad68e6cf6b99d6207f3fb887474e8f0a",
+   "assessment_id": "0001018724-2026-11-30-aee30f0a67b1",
+   "input_hash": "aee30f0a67b11bb82c5f22a170264f8c49f720a824b9a6569574a9e14bdcfabd",
    "code_fingerprint": "bc7cf0f65c8cd9417b96033d21d5e477090c5c05dd8ed2bb31bf83f9e09c4f9b",
    "sources": {
     "companyfacts": {
      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json",
      "sha256": "acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd",
-     "fetched_at": "2026-11-23T18:05:15Z",
+     "fetched_at": "2026-11-30T19:09:57Z",
      "bytes": 4554378
     },
     "submissions": {
      "url": "https://data.sec.gov/submissions/CIK0001018724.json",
-     "sha256": "ef682ef1320af3594772cd1088dccc8620613dc7f1b64b8a1577e8831932d600",
-     "fetched_at": "2026-11-23T18:05:15Z",
-     "bytes": 160089
+     "sha256": "4a8fbddc2ba1e16e8b198eceaae63778156b13739d1490d9060190c54d62889a",
+     "fetched_at": "2026-11-30T19:09:56Z",
+     "bytes": 159796
     }
    },
    "counts": {
     "facts": 30289,
     "facts_new_in_db": 0,
-    "filings_registered": 406,
-    "ten_k": 27,
-    "ten_q": 81,
-    "proxy": 27,
+    "filings_registered": 402,
+    "ten_k": 26,
+    "ten_q": 80,
+    "proxy": 26,
     "amendments": 2
    },
    "periods": [

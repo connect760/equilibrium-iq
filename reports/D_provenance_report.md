@@ -5,9 +5,9 @@ Every figure below is traceable to one SEC accession number and filing date. Raw
 
 ## MICROSOFT CORP (MSFT)
 
-- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json · fetched 2026-11-23T18:04:59Z · 4,938,072 bytes · sha256 `8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea`
-- submissions: https://data.sec.gov/submissions/CIK0000789019.json · fetched 2026-11-23T18:04:58Z · 186,831 bytes · sha256 `0c7415804bdda6f5daea74122223596eecc02ee5fe23de8e83cf4e2630ff03e0`
-- assessment id `0000789019-2026-11-23-a769b390bd0b` · input hash `a769b390bd0b11ef565b18d91259016ccf5fbce7faa60e34330a2967d122728f`
+- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json · fetched 2026-11-30T19:09:10Z · 4,938,072 bytes · sha256 `8c1903c041f5c27e86ed15f37debb1f41882b7904bba129ef9edc76478b1e8ea`
+- submissions: https://data.sec.gov/submissions/CIK0000789019.json · fetched 2026-11-30T19:09:09Z · 185,316 bytes · sha256 `562abb0a5e834bd4c5510e4cc2e130c5d9cf8b1c076328804f7588c6a03f2963`
+- assessment id `0000789019-2026-11-30-bf2466f0f596` · input hash `bf2466f0f5966c5513310e93bad026636891706e6364bb5bd585eefc7eedeb50`
 
 | Accession | form | filed | document |
 |---|---|---|---|
@@ -21,9 +21,9 @@ Every figure below is traceable to one SEC accession number and filing date. Raw
 
 ## NVIDIA CORP (NVDA)
 
-- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json · fetched 2026-11-23T18:04:59Z · 4,092,966 bytes · sha256 `19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff`
-- submissions: https://data.sec.gov/submissions/CIK0001045810.json · fetched 2026-11-23T18:04:59Z · 160,424 bytes · sha256 `9df2c689497def8563b4e1efc4b58336a308beb626908b12a4d4be8df638de4e`
-- assessment id `0001045810-2026-11-23-b41026fb8244` · input hash `b41026fb82449af7e7f044ea5faea7d30f7b994fc182bb011a6d18e9c3e383ce`
+- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json · fetched 2026-11-30T19:09:12Z · 4,092,966 bytes · sha256 `19ef503a5770f5660964b3c3aea6937579d9b359da344afe6a9adf59c63d26ff`
+- submissions: https://data.sec.gov/submissions/CIK0001045810.json · fetched 2026-11-30T19:09:11Z · 160,578 bytes · sha256 `7c07b0a81346ce337884f26d353cd752ad7db6b380e980f73f7c60297a51ad63`
+- assessment id `0001045810-2026-11-30-a57c3fa5eba6` · input hash `a57c3fa5eba68ac81752456eb55cc85a0fd45004ced10cb7bb8efd06653054d9`
 
 | Accession | form | filed | document |
 |---|---|---|---|
@@ -46,9 +46,9 @@ Every figure below is traceable to one SEC accession number and filing date. Raw
 
 ## JPMORGAN CHASE & CO (JPM)
 
-- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json · fetched 2026-11-23T18:05:14Z · 8,154,377 bytes · sha256 `3e0b811866fbd03593491d35f0ac32627f0269f35e9a0e8943a4f06c55b84c30`
-- submissions: https://data.sec.gov/submissions/CIK0000019617.json · fetched 2026-11-23T18:04:59Z · 4,648,393 bytes · sha256 `20f34042f15c2070a573341c6da499d0ef40a42a50d335b72c7f38b5cdca7cb1`
-- assessment id `0000019617-2026-11-23-6318b115974a` · input hash `6318b115974abb7e369e85781d9c2f78bb2291a79c4708dbe3af6352745ccf43`
+- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json · fetched 2026-11-30T19:09:54Z · 8,168,472 bytes · sha256 `b67ba068adae1b339e69246b5ea4de44cee7cf3fc5b1aed337be3f792c8452ec`
+- submissions: https://data.sec.gov/submissions/CIK0000019617.json · fetched 2026-11-30T19:09:13Z · 4,672,818 bytes · sha256 `c3d4044862b6cecabc68ed916ae5024ab60ac07fbd50f9e8facb3fa655764b66`
+- assessment id `0000019617-2026-11-30-80ad07842d18` · input hash `80ad07842d18835b9d3eb2a0e48ebc36a1451a60ffa3c056c2f13df626d86c62`
 
 | Accession | form | filed | document |
 |---|---|---|---|
@@ -70,9 +70,9 @@ Every figure below is traceable to one SEC accession number and filing date. Raw
 
 ## Apple Inc. (AAPL)
 
-- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json · fetched 2026-11-23T18:05:15Z · 3,859,564 bytes · sha256 `f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad`
-- submissions: https://data.sec.gov/submissions/CIK0000320193.json · fetched 2026-11-23T18:05:14Z · 164,356 bytes · sha256 `f001022596bb110c821112a8b12f794e0d5c545475b7d5f0ccfb42d9b431e57b`
-- assessment id `0000320193-2026-11-23-dd418d11aa7e` · input hash `dd418d11aa7ebf33003cfa26e4dc900c02eeb251e554b0ffe47310567d7aba1f`
+- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json · fetched 2026-11-30T19:09:55Z · 3,859,564 bytes · sha256 `f085735b4d08fb116ade18d24247ffabe11df8eb52eae6556b165831f15ef1ad`
+- submissions: https://data.sec.gov/submissions/CIK0000320193.json · fetched 2026-11-30T19:09:55Z · 164,799 bytes · sha256 `11b7ed95c9b13eb0900649dc5ca9ff0a2736dd7bce7111761dcacae758ff45ad`
+- assessment id `0000320193-2026-11-30-e6621aada940` · input hash `e6621aada940ef349a75e2a23551a887b9039c8b8ed056ad04b4800c8644506e`
 
 | Accession | form | filed | document |
 |---|---|---|---|
@@ -86,9 +86,9 @@ Every figure below is traceable to one SEC accession number and filing date. Raw
 
 ## AMAZON COM INC (AMZN)
 
-- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json · fetched 2026-11-23T18:05:15Z · 4,554,378 bytes · sha256 `acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd`
-- submissions: https://data.sec.gov/submissions/CIK0001018724.json · fetched 2026-11-23T18:05:15Z · 160,089 bytes · sha256 `ef682ef1320af3594772cd1088dccc8620613dc7f1b64b8a1577e8831932d600`
-- assessment id `0001018724-2026-11-23-6c1b6a5eb612` · input hash `6c1b6a5eb6123e53b82be2f387e8cd6cad68e6cf6b99d6207f3fb887474e8f0a`
+- companyfacts: https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json · fetched 2026-11-30T19:09:57Z · 4,554,378 bytes · sha256 `acddb7c0a6973a1fd08372de3b292298a34eae7f42a7eedc4bdebd3ac659c8fd`
+- submissions: https://data.sec.gov/submissions/CIK0001018724.json · fetched 2026-11-30T19:09:56Z · 159,796 bytes · sha256 `4a8fbddc2ba1e16e8b198eceaae63778156b13739d1490d9060190c54d62889a`
+- assessment id `0001018724-2026-11-30-aee30f0a67b1` · input hash `aee30f0a67b11bb82c5f22a170264f8c49f720a824b9a6569574a9e14bdcfabd`
 
 | Accession | form | filed | document |
 |---|---|---|---|
