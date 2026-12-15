@@ -1,13 +1,13 @@
 # C. Financial-data extraction report
 
-Assessment date 2026-11-30 · generated 2026-11-30T19:14:23Z · source: SEC EDGAR (data.sec.gov companyfacts + submissions)
+Assessment date 2026-12-15 · generated 2026-12-15T01:40:40Z · source: SEC EDGAR (data.sec.gov companyfacts + submissions)
 
 Values are USD millions as filed. '—' means the item was not reported for that period (never zero-filled). Concept = the us-gaap tag actually used.
 
 
 ## MICROSOFT CORP (MSFT) · CIK 0000789019 · model: corporate
 
-SIC 7372 Services-Prepackaged Software · fiscal year end 0630 · 33,058 XBRL facts · 336 filings registered (18 10-K, 56 10-Q, 19 DEF 14A, 1 10-K/10-Q amendments)
+SIC 7372 Services-Prepackaged Software · fiscal year end 0630 · 33,058 XBRL facts · 334 filings registered (18 10-K, 56 10-Q, 18 DEF 14A, 1 10-K/10-Q amendments)
 
 | Item | concept | 2021-06-30 | 2022-06-30 | 2023-06-30 | 2024-06-30 | 2025-06-30 | 2026-06-30 |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -65,7 +65,7 @@ SIC 7372 Services-Prepackaged Software · fiscal year end 0630 · 33,058 XBRL fa
 
 ## NVIDIA CORP (NVDA) · CIK 0001045810 · model: corporate
 
-SIC 3674 Semiconductors & Related Devices · fiscal year end 0131 · 27,281 XBRL facts · 418 filings registered (27 10-K, 85 10-Q, 29 DEF 14A, 4 10-K/10-Q amendments)
+SIC 3674 Semiconductors & Related Devices · fiscal year end 0131 · 27,660 XBRL facts · 420 filings registered (27 10-K, 86 10-Q, 29 DEF 14A, 4 10-K/10-Q amendments)
 
 | Item | concept | 2021-01-31 | 2022-01-30 | 2023-01-29 | 2024-01-28 | 2025-01-26 | 2026-01-25 |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -123,7 +123,7 @@ SIC 3674 Semiconductors & Related Devices · fiscal year end 0131 · 27,281 XBRL
 
 ## JPMORGAN CHASE & CO (JPM) · CIK 0000019617 · model: bank
 
-SIC 6021 National Commercial Banks · fiscal year end 1231 · 55,452 XBRL facts · 485 filings registered (12 10-K, 37 10-Q, 12 DEF 14A, 0 10-K/10-Q amendments)
+SIC 6021 National Commercial Banks · fiscal year end 1231 · 55,712 XBRL facts · 490 filings registered (12 10-K, 38 10-Q, 12 DEF 14A, 0 10-K/10-Q amendments)
 
 | Item | concept | 2020-12-31 | 2021-12-31 | 2022-12-31 | 2023-12-31 | 2024-12-31 | 2025-12-31 |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -225,7 +225,7 @@ SIC 3571 Electronic Computers · fiscal year end 0925 · 25,604 XBRL facts · 42
 
 ## AMAZON COM INC (AMZN) · CIK 0001018724 · model: corporate
 
-SIC 5961 Retail-Catalog & Mail-Order Houses · fiscal year end 1231 · 30,289 XBRL facts · 402 filings registered (26 10-K, 80 10-Q, 26 DEF 14A, 2 10-K/10-Q amendments)
+SIC 5961 Retail-Catalog & Mail-Order Houses · fiscal year end 1231 · 30,289 XBRL facts · 403 filings registered (26 10-K, 80 10-Q, 26 DEF 14A, 2 10-K/10-Q amendments)
 
 | Item | concept | 2020-12-31 | 2021-12-31 | 2022-12-31 | 2023-12-31 | 2024-12-31 | 2025-12-31 |
 |---|---|---:|---:|---:|---:|---:|---:|

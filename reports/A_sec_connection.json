@@ -2,9 +2,9 @@
  "ok": true,
  "url": "https://data.sec.gov/submissions/CIK0000789019.json",
  "status": 200,
- "bytes": 185316,
- "sha256": "562abb0a5e834bd4c5510e4cc2e130c5d9cf8b1c076328804f7588c6a03f2963",
- "fetched_at": "2026-11-30T19:09:09Z",
+ "bytes": 186426,
+ "sha256": "d703510240333bf6f8f1e268dc95041631096750453829139c3a2a15067fd453",
+ "fetched_at": "2026-12-15T01:37:44Z",
  "entity": "MICROSOFT CORP",
  "cik": "0000789019"
 }
